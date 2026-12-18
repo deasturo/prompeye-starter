@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+/* Token warna kelas, dipakai lewat kelas seperti bg-brand-navy atau text-brand-teal. */
+@theme {
+  --color-brand-navy: #13143a;
+  --color-brand-navy-soft: #1c1c44;
+  --color-brand-teal: #0a9e9d;
+}
